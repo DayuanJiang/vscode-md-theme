@@ -44,3 +44,27 @@ body.vscode-body {
 .vscode-body hr { border: none !important; border-top: 1px solid #b8cbe0 !important; background: none !important; height: 0 !important; }
 .vscode-body ul, .vscode-body ol { padding-left: 1.6em; }
 .vscode-body img { max-width: 100%; filter: none !important; }
+
+/* ---- Code highlighting: force VS Code Light+ palette (the preview otherwise inherits the
+   editor's dark-theme token colors, which are too pale on the light code-block background) ---- */
+.vscode-body pre code, .vscode-body .hljs { color: #1f2430 !important; background: transparent !important; }
+.vscode-body .hljs-comment, .vscode-body .hljs-quote { color: #008000 !important; font-style: italic; }
+.vscode-body .hljs-keyword, .vscode-body .hljs-selector-tag, .vscode-body .hljs-literal,
+.vscode-body .hljs-section, .vscode-body .hljs-meta, .vscode-body .hljs-template-tag,
+.vscode-body .hljs-template-variable, .vscode-body .hljs-doctag { color: #0000ff !important; }
+.vscode-body .hljs-built_in, .vscode-body .hljs-type, .vscode-body .hljs-title.class_,
+.vscode-body .hljs-class .hljs-title { color: #267f99 !important; }
+.vscode-body .hljs-string, .vscode-body .hljs-regexp, .vscode-body .hljs-addition,
+.vscode-body .hljs-char.escape_ { color: #a31515 !important; }
+.vscode-body .hljs-number { color: #098658 !important; }
+.vscode-body .hljs-title, .vscode-body .hljs-title.function_, .vscode-body .hljs-function .hljs-title { color: #795e26 !important; }
+.vscode-body .hljs-variable, .vscode-body .hljs-attr, .vscode-body .hljs-params,
+.vscode-body .hljs-property, .vscode-body .hljs-variable.language_ { color: #001080 !important; }
+.vscode-body .hljs-attribute { color: #e50000 !important; }
+.vscode-body .hljs-name, .vscode-body .hljs-tag, .vscode-body .hljs-selector-class,
+.vscode-body .hljs-selector-id, .vscode-body .hljs-selector-attr, .vscode-body .hljs-selector-pseudo { color: #800000 !important; }
+.vscode-body .hljs-symbol, .vscode-body .hljs-bullet, .vscode-body .hljs-link { color: #0451a5 !important; }
+.vscode-body .hljs-deletion { color: #a31515 !important; background: #ffeef0 !important; }
+.vscode-body .hljs-subst, .vscode-body .hljs-punctuation, .vscode-body .hljs-operator { color: #1f2430 !important; }
+.vscode-body .hljs-emphasis { font-style: italic; }
+.vscode-body .hljs-strong { font-weight: bold; }
