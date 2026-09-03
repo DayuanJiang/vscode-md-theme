@@ -1,0 +1,46 @@
+/* md2pdf style for VS Code markdown preview.
+   Mirrors ~/.claude/skills/md2pdf/style.css (blue accent #2563ab, light-blue h2 boxes,
+   striped tables, Hiragino fonts). Used via "markdown.styles" in user settings (jsdelivr CDN). */
+body.vscode-body {
+  background-color: #ffffff !important;
+  color: #1f2430 !important;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.8 !important;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px !important;
+}
+.vscode-body h1, .vscode-body h2, .vscode-body h3 { font-weight: bold !important; }
+.vscode-body h1 {
+  font-size: 20px !important; color: #1a3a6b !important;
+  border-bottom: 3px solid #2563ab !important; padding-bottom: 6px !important; margin-top: 32px;
+}
+.vscode-body h2 {
+  font-size: 15px !important; color: #1a3a6b !important; background: #eef4fb !important;
+  padding: 8px 10px !important; border-left: 4px solid #2563ab !important; border-bottom: none !important;
+  margin-top: 28px;
+}
+.vscode-body h3 { font-size: 14px !important; color: #2563ab !important; margin-top: 22px; }
+.vscode-body a { color: #2563ab !important; }
+.vscode-body table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 12px; }
+.vscode-body table th, .vscode-body table td { border: 1px solid #b8cbe0 !important; padding: 6px 10px !important; text-align: left; }
+.vscode-body table th { background: #eef4fb !important; color: #1a3a6b !important; }
+.vscode-body table tr { background: transparent !important; border-top: none !important; }
+.vscode-body table tr:nth-child(even) td { background: #f7fafd !important; }
+.vscode-body code {
+  background: #eef4fb !important; color: #1a3a6b !important;
+  padding: 1px 4px; border-radius: 3px; font-size: 12px !important;
+}
+.vscode-body pre {
+  background: #f7fafd !important; border: 1px solid #b8cbe0 !important;
+  border-radius: 4px; padding: 12px !important; overflow-x: auto;
+}
+.vscode-body pre code { background: none !important; padding: 0; color: #1f2430 !important; }
+.vscode-body blockquote {
+  border-left: 4px solid #b8cbe0 !important; margin-left: 0; padding-left: 14px;
+  color: #4a5568 !important; background: none !important;
+}
+.vscode-body hr { border: none !important; border-top: 1px solid #b8cbe0 !important; background: none !important; height: 0 !important; }
+.vscode-body ul, .vscode-body ol { padding-left: 1.6em; }
+.vscode-body img { max-width: 100%; filter: none !important; }
